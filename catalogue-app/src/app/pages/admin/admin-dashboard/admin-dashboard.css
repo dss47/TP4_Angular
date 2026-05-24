@@ -1,0 +1,13 @@
+.stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 12px;
+  margin: 12px 0 16px;
+}
+
+.stat-card {
+  background: #f3f4f6;
+  padding: 12px;
+  border-radius: 6px;
+  text-align: center;
+}

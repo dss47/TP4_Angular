@@ -1,0 +1,37 @@
+.admin-layout {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 16px;
+}
+
+.admin-sidebar {
+  background: #111827;
+  color: white;
+  padding: 16px;
+  border-radius: 8px;
+}
+
+.admin-sidebar nav {
+  display: grid;
+  gap: 8px;
+  margin: 12px 0;
+}
+
+.admin-sidebar a {
+  color: #cbd5f5;
+  text-decoration: none;
+  padding: 6px 8px;
+  border-radius: 4px;
+}
+
+.admin-sidebar a.actif {
+  background: #dd0031;
+  color: white;
+  font-weight: bold;
+}
+
+.admin-content {
+  background: white;
+  padding: 16px;
+  border-radius: 8px;
+}
